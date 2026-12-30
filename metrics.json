@@ -1,0 +1,31 @@
+{
+  "data_origin": "SYNTHETIC_DEMO",
+  "total_n": 32000,
+  "train_n": 17525,
+  "validation_n": 5829,
+  "test_n": 8646,
+  "model": "Logistic Regression",
+  "test_base_rate": 0.3603,
+  "test_auc": 0.7738,
+  "test_average_precision": 0.6735,
+  "test_brier": 0.1798,
+  "test_precision": 0.675,
+  "test_recall": 0.4668,
+  "test_f1": 0.5519,
+  "confusion_matrix": {
+    "tn": 4831,
+    "fp": 700,
+    "fn": 1661,
+    "tp": 1454
+  },
+  "risk_distribution": {
+    "Low": 4769,
+    "Medium": 2509,
+    "High": 1368
+  },
+  "validation_candidates": {
+    "Logistic Regression": 0.7738,
+    "Gradient Boosted Trees": 0.7692
+  },
+  "caution": "Synthetic demonstration data. No real hotel validation; not a production-ready cancellation prediction."
+}
