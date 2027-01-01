@@ -11,18 +11,6 @@ A **fully functional, self-contained Streamlit machine-learning demonstration** 
 - **Model Evaluation:** confusion matrix and ROC curve; threshold slider.
 - **Model Card & Ethics:** intended use, metrics, privacy, limitations and AI disclosure.
 
-## Quick start in VS Code / Windows PowerShell
-Extract the ZIP. Open **the folder that directly contains `app.py`** in VS Code. Run:
-
-```powershell
-python -m pip install --use-feature=truststore --default-timeout=300 --retries=10 -r requirements.txt
-python -m streamlit run app.py
-```
-
-Visit the `http://localhost:8501` address printed in PowerShell. The model and data are **already included**; you do not need to run `train_model.py` just to launch the app.
-
-**Python:** Trained and tested locally using Python 3.13 + scikit-learn 1.8.0. Choose Python 3.13 when deploying, where available. The `requirements.txt` specifies compatible library versions; if Community Cloud provides a different Python version, test the loaded model explicitly before a live demo.
-
 ## Project structure
 ```
 app.py
@@ -62,23 +50,9 @@ python train_model.py
 ```
 This recreates the generated dataset, comparisons, model and scored CSV from the fixed random seed 29. If an authenticated real hotel dataset is prepared to follow this schema and includes properly dated `booking_date`, use `python train_model.py --csv cleaned_hotels.csv`. This is a technical entry point, not permission to claim real-world validity without validation and review. Note: the script's example date cutoffs (2024/2025/2026) assume the demo period and must be changed for any different time span.
 
-## Power BI (required for the rubric)
-Follow `powerbi/POWER_BI_SETUP.md` to produce your own `.pbix` and export visuals. The PowerPoint **contains interim Python-generated chart previews**, not false claims that they came from Power BI. Replace image placeholders with genuine Power BI exports for your final presentation.
-
-## Deploy to GitHub + Streamlit Community Cloud
-1. Create a separate **public** repository, e.g. `smart-tourism-cancellation-intelligence`.
-2. Upload *contents* of this folder, not the outer ZIP. Keep `app.py`, `requirements.txt` and `models/` in their correct paths.
-3. Open https://share.streamlit.io/ > Create app, connect GitHub. Branch `main`; main file `app.py`.
-4. Choose Python **3.13** if you see a version choice. Click Deploy, open the actual `.streamlit.app` URL, and test all five workspaces, including a booking prediction.
-5. Record a narrated presentation and a live browser demonstration (≤30 minutes); upload to an accessible video platform.
-6. Insert the **real** URLs for GitHub, Streamlit and video in the final PowerPoint. Never submit a guessed URL.
-
-Docs: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy
-
 ## Data and citations
 This release uses a **synthetic generator**, not the published real-world hotel demand data. For an optional subsequent research-grade validation dataset, see Nuno António, Ana de Almeida & Luís Nunes (2019), *Hotel booking demand datasets*, *Data in Brief* 22, 41–49: https://doi.org/10.1016/j.dib.2018.11.126. Its original observations describe two hotels in **Portugal**, not Pahang, and are **not contained** in this ZIP.
 
 Model-card basis: Mitchell et al. (2019), https://doi.org/10.1145/3287560.3287596.
 
-## Student / AI use
-Prepared for Nur Ain Athirah Binti Mohd Hanafi (M152520013). See `AI_USE_DISCLOSURE.md`. Before signing the Honour's Pledge, personally inspect the code, sources, metrics and limitations and ensure compliance with the instructor's AI disclosure guidance.
+
